@@ -17,7 +17,7 @@ A shared archive of class presentations, presenters, slides, and review question
 Update this table as groups and presentation dates are confirmed. Replace every placeholder with the correct information.
 
 | No. | Topic | Presenters | Presentation Date | Slides 
-|:---:|---|---|---|---|---|
+|:---:|---|---|---|---|
 | 01 | [transactions] | [Jamali-Sedighi-Omrani] | [07-28] | [Slides](presentations/01-transactions/) 
 | 02 | [indexing] | [Faraji-RamezaniPoor] | [08-05] | [Slides](presentations/02-indexing/) 
 | 03 | [distributed] | [Aghaei-Nahayati] | [08-12] | [Slides](presentations/03-distributed/) 
